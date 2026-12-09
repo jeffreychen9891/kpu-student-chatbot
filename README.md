@@ -48,7 +48,7 @@ DB_PASSWORD=
 DB_NAME=kpu_chatbot
 DB_PORT=3306
 
-# 2) Rasa 模型（仓库里的 models/*.tar.gz 是 2026-02-22 的训练产物；重训用）
+# 2) Rasa 模型（团队原仓库带 2026-02-22 的训练产物；本仓库瘦身时移除了 .rasa 缓存与模型文件）
 rasa train
 
 # 3) 起全套
