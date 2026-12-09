@@ -5,7 +5,7 @@ A student-support chatbot for Kwantlen Polytechnic University (KPU): **Rasa 3.6 
 > Team course project. This repository is a copy of the team repo, plus the data-pipeline scripts I wrote (`pipeline/`) and this README.
 > Original team repository: <https://github.com/Asmaalmasrii/Final-Project-Student-Chatbot>
 
-## 我负责的部分（jeffreychen9891，14 / 23 commits）
+## 我负责的部分（原团队仓库 23 次提交中我占 14 次）
 
 | 模块 | 内容 |
 |---|---|
